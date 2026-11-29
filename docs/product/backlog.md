@@ -8,7 +8,7 @@ Backlog items are ordered by their contribution to the Product Goal.
 
 | Item (PBI) | Core Job | Context | Status | Driver |
 |---|---|---|---|---|
-| D614. Dark mode (p7 s1) | Use the app at night | Asked for in the feedback form. |  |  |
+| D614. Dark mode (p7 s3) | Use the app at night | Asked for in the feedback form. |  |  |
 | R231. Email a reminder 3 days before the trial ends | Decide before the trial runs out | Goes to the trial owner. The link opens the plans page. |  |  |
 | E705. Export a board as PDF | Print the plan | For people who print their plans. |  |  |
 | T348. Show an onboarding checklist on day one | Get a first result fast | Three steps to a first result. It stays until they are done. |  |  |
